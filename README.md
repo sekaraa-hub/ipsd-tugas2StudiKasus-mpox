@@ -1,5 +1,9 @@
 # Tugas 2 IPSD — Klasifikasi Foto Kulit Mpox
-Nama / NIM: Ihsanul Rizky Merdiansyah / 109102500026
+Nama / NIM: Kasih Pratama 109102500009
+Nama / NIM: Ulyva Lia Ramadhani 109102500010
+Nama / NIM: Azril Pratama Nugroho 09102500020
+Nama / NIM: Duta Sekar Alim 109102500022
+Nama / NIM: Ihsanul Rizky Merdiansyah 109102500026
 
 ## Video
 https://youtu.be/YOUR_VIDEO_LINK_HERE
